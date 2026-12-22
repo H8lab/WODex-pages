@@ -1,0 +1,1 @@
+import{d as a,l as o,Z as r,w as t,o as n,m}from"./index-DlboSLxu.js";const d=a({__name:"Panel",props:{as:{default:"section"}},setup(e){return(s,l)=>(n(),o(r(e.as),{class:"sm:rounded-2xl sm:border sm:border-base-200 sm:bg-surface sm:p-5"},{default:t(()=>[m(s.$slots,"default")]),_:3}))}});export{d as _};
